@@ -1,5 +1,5 @@
-## Hi there 👋
-
+## Hi there, I'm Michal 👋
+I'm pasionate about technologies, specifically cloud solutions and microservices which run under high availability conditions. I enjoy learning new things, experimenting and having fun 🙃 If not reading and/or writing some code, you can catch me on the street running marathons (less frequent) or just running around (more frequent), biking (even less frequent) or hiking (the least frequent... 😵‍💫). 
 <!--
 **michal-mm/michal-mm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
